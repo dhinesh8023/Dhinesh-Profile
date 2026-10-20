@@ -1,578 +1,807 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of a passionate fresher — projects, skills, internships & hackathons." />
-  <title>Dhinesh J | Fresher Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="Style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhinesh J — IT Fresher &amp; Full Stack Web Developer Portfolio</title>
+<meta name="description" content="Portfolio of Dhinesh J, an IT Fresher and Full Stack Web Developer skilled in React.js, JavaScript, Python, Node.js, and modern web technologies. Open to software engineer and developer roles.">
+<meta name="keywords" content="Dhinesh J, IT Fresher, Web Developer, Full Stack Developer, React Developer, Software Engineer Fresher, Hindusthan College of Engineering and Technology, Portfolio">
+<meta name="author" content="Dhinesh J">
+
+<!-- Open Graph / Social Meta -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://about-me-woad-phi.vercel.app">
+<meta property="og:title" content="Dhinesh J — IT Fresher &amp; Full Stack Web Developer">
+<meta property="og:description" content="Explore projects, skills, certifications, and internship experiences of Dhinesh J, B.Tech IT student & aspiring software engineer.">
+<meta property="og:image" content="profile.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%230e1412' stroke='%23e7b64a' stroke-width='2'/><text x='16' y='21' font-family='monospace' font-size='14' font-weight='bold' fill='%23e7b64a' text-anchor='middle'>DJ</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-      <canvas id="particle-canvas" aria-hidden="true"></canvas>
-  <div class="gradient-orbs" aria-hidden="true">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-  </div>
-  <div class="grid-overlay" aria-hidden="true"></div>
+<body class="loading">
+<div id="loader"><div class="ld-logo">dhinesh<span>.dev</span></div><div class="ld-bar"><i></i></div></div>
+<div id="scrollProgress"></div>
 
-  <!-- Navigation -->
-  <header class="header" id="header">
-    <nav class="nav container">
-      <a href="#home" class="nav-logo">
-        <span class="logo-bracket">&lt;</span>Dhinesh<span class="logo-bracket">&gt;</span>
-      </a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-menu" id="nav-menu">
-        <li><a href="#home" class="nav-link active">Home</a></li>
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#education" class="nav-link">Education</a></li>
-        <li><a href="#certificates" class="nav-link">Certificates</a></li>
-        <li><a href="#services" class="nav-link">Services</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
+<!-- ============================= TOPBAR / NAV ============================= -->
+<div class="topbar">
+  <a href="#home" class="logo">dhinesh<span>.dev</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span></button>
+</div>
+
+<nav class="dock" id="dock">
+  <button data-target="home" data-label="Home" class="active"></button>
+  <button data-target="about" data-label="About"></button>
+  <button data-target="skills" data-label="Skills"></button>
+  <button data-target="tools" data-label="Tools"></button>
+  <button data-target="achievements" data-label="Achievements"></button>
+  <button data-target="projects" data-label="Projects"></button>
+  <button data-target="mini-projects" data-label="Mini Projects"></button>
+  <button data-target="journey" data-label="Journey"></button>
+  <button data-target="education" data-label="Education"></button>
+  <button data-target="certificates" data-label="Certificates"></button>
+  <button data-target="services" data-label="Services"></button>
+  <button data-target="contact" data-label="Contact"></button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#tools">Tools</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#mini-projects">Mini Projects</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ============================= HERO ============================= -->
+<section id="home">
+  <canvas id="heroCanvas"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="hero-hi">Hello, I'm</p>
+      <h1>Dhinesh J<br><span class="accent gradient-text">IT Fresher &amp; Web Developer</span></h1>
+      <div class="terminal">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <div class="row"><span class="prompt">$</span><span>whoami</span></div>
+        <div class="row"><span class="prompt">&gt;</span><span class="typed" id="typedRole"></span><span class="cursor"></span></div>
+      </div>
+      <p class="lede">B.Tech IT student &amp; full stack web developer passionate about crafting clean, modern web applications. Proven real-world experience through dual internships at Glowlogics and Saiket Systems, hackathons, and shipped projects.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-solid">View Projects</a>
+        <a href="#certificates" class="btn btn-ghost">Certificates</a>
+        <a href="resume.pdf" class="btn btn-ghost" download="Dhinesh_J_Resume.pdf" title="Download Resume (PDF)">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+          Resume
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/dhinesh8023" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.4c0-1 .3-1.6 1-2.2-3.4-.4-7-1.7-7-7.5A5.9 5.9 0 0 1 12 4.8a5.5 5.5 0 0 1 5-1.4c1 0 2 .4 2 .4a5.9 5.9 0 0 1 1.6 4.1c0 5.8-3.6 7.1-7 7.5.7.6 1 1.4 1 2.5V22"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/dhinesh-j-129a66315" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="7.5" y1="10.5" x2="7.5" y2="16.5"/><circle cx="7.5" cy="7" r=".3"/><path d="M11.5 16.5v-4a2.5 2.5 0 0 1 5 0v4"/><line x1="11.5" y1="10.5" x2="11.5" y2="16.5"/></svg>
+        </a>
+        <a href="https://wa.me/919363930584" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.5-6.6"/><path d="M8 10a1 1 0 0 1 1-1h.3a1 1 0 0 1 .9.6l.6 1.4a1 1 0 0 1-.2 1.1l-.5.5a5 5 0 0 0 2.3 2.3l.5-.5a1 1 0 0 1 1.1-.2l1.4.6a1 1 0 0 1 .6.9v.3a1 1 0 0 1-1 1A8 8 0 0 1 8 10z"/></svg>
+        </a>
+        <a href="mailto:dhineshjayavel35@gmail.com" aria-label="Email">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="avatar-ph" id="heroAvatarFallback">DJ</div>
+        <img src="profile.jpg" alt="Dhinesh J" onerror="this.style.display='none'" id="heroAvatarImg">
+        <div class="hero-tag"><i></i> Open to work · Coimbatore, IN</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>scroll</span><span class="line"></span></div>
+</section>
+
+<!-- ============================= ABOUT ============================= -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo-wrap reveal-io">
+      <div class="about-photo">
+        <div class="ph-fallback">DJ</div>
+        <img src="profile.jpg" alt="Dhinesh J portrait" onerror="this.style.display='none'">
+      </div>
+      <div class="sticky-note">Open to work</div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">About me</p>
+      <h2 style="font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:1.2rem;">Get to know the person behind the code.</h2>
+      <h3>B.Tech IT student ready to make an immediate impact</h3>
+      <p>I am a pre-final year Information Technology undergraduate at Hindusthan College of Engineering and Technology (CGPA: 8.5/10), passionate about full stack web development and software engineering. My journey is rooted in turning conceptual designs into responsive, high-performing web applications.</p>
+      <p>Through two professional web development internships (Glowlogics and Saiket Systems), collaborative hackathons like Hackace 2026, and continuous project building, I've developed a rigorous problem-solving mindset and practical teamwork skills. I am actively seeking an entry-level software engineer role or developer internship where I can learn from experienced mentors and build impactful products.</p>
+      <ul class="about-points reveal-io">
+        <li><svg class="icon" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Strong problem-solving &amp; data structures mindset</li>
+        <li><svg class="icon" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Hands-on React, JavaScript, Node.js &amp; Python experience</li>
+        <li><svg class="icon" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>2x Web Development Internships &amp; Hackathon finalist</li>
+        <li><svg class="icon" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Passionate about clean code, UI/UX &amp; performance</li>
       </ul>
-    </nav>
-  </header>
-
-  <main>
-    <!-- Hero Section -->
-    <section class="hero section" id="home">
-      <div class="container hero-content">
-        <p class="hero-greeting animate-fade-up">Hello, I'm</p>
-        <h1 class="hero-name animate-fade-up delay-1">
-          <span class="gradient-text">Dhinesh J</span>
-        </h1>
-        <p class="hero-role animate-fade-up delay-2">
-          Aspiring <span id="typed-text"></span><span class="cursor-blink">|</span>
-        </p>  
-        <p class="hero-desc animate-fade-up delay-3">
-          A passionate fresher eager to learn, build, and grow. I love turning ideas into
-          real projects through internships, hackathons, and hands-on coding.
-        </p>
-        <div class="hero-buttons animate-fade-up delay-4">
-          <a href="#projects" class="btn btn-primary">
-            <i class="fas fa-code"></i> View Projects
-          </a>
-          <a href="#certificates" class="btn btn-outline">
-            <i class="fas fa-certificate"></i> Certificates
-          </a>
-          <a href="resume.pdf.jpeg" class="btn btn-outline" download>
-            <i class="fas fa-download"></i> Resume
-          </a>
-          <br>
-        </div>
-        <div class="hero-social animate-fade-up delay-5">
-          <a href="https://github.com/Dhinesh8023" target="_blank" rel="noopener" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/dhinesh-j-129a66315" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-           <a href="https://wa.me/919363930584" target="_blank"><i class='fab fa-whatsapp'></i>
-              </a>
-        </div>
-        </div>
-      </div>
-      </div>
-      <a href="#about" class="scroll-indicator" aria-label="Scroll down">
-        <span class="mouse">
-          <span class="wheel"></span>
-        </span>
-      </a>
-    </section>
-
-    <!-- About Section -->
-    <section class="section" id="about">
-      <div class="container">
-        <h2 class="section-title" data-animate>About <span class="gradient-text">Me</span></h2>
-        <p class="section-subtitle" data-animate>Get to know the person behind the code</p>
-        <div class="about-grid">
-<div class="about-image" data-animate>
-    <div class="hang-rig">
-        <span class="hang-pin"></span>
-        <div class="hang-string"></div>
-        <div class="image-frame">
-            <div class="frame-clip"></div>
-            <img src="profile.jpg" alt="Dhinesh J" class="profile-image">
-            <div class="image-glow"></div>
-            <span class="status-badge"><i class="fas fa-circle"></i> Open to work</span>
-        </div>
-    </div>
-</div>  
-          <div class="about-text" data-animate>
-            <h3>3rd Year Student Ready to Make an Impact</h3>
-            <p>
-              I'm a 3rd year student with a strong foundation in Information Technology and a hunger
-              to apply what I've learned in the real world. Through internships and hackathons,
-              I've gained practical experience in building web applications, solving problems
-              under pressure, and collaborating with teams.
-            </p>
-            <p>
-              I'm actively looking for opportunities where I can contribute, learn from
-              experienced mentors, and grow into a skilled software developer.
-            </p>
-            <ul class="about-highlights">
-              <li><i class="fas fa-check-circle"></i> Strong problem-solving mindset</li>
-              <li><i class="fas fa-check-circle"></i> Quick learner & team player</li>
-              <li><i class="fas fa-check-circle"></i> Hackathon & internship experience</li>
-              <li><i class="fas fa-check-circle"></i> Passionate about clean code</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section section-alt" id="skills">
-      <div class="container">
-        <h2 class="section-title" data-animate>My <span class="gradient-text">Skills</span></h2>
-        <p class="section-subtitle" data-animate>Technologies I'm learning and working with</p>
-        <div class="skills-grid">
-          <div class="skill-card" data-animate>
-            <div class="skill-icon"><i class="fab fa-html5"></i></div>
-            <h4>HTML & CSS</h4>
-            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-          </div>
-          <div class="skill-card" data-animate>
-            <div class="skill-icon"><i class="fab fa-js"></i></div>
-            <h4>JavaScript</h4>
-            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
-          </div>
-          <div class="skill-card" data-animate>
-            <div class="skill-icon"><i class="fab fa-python"></i></div>
-            <h4>Python</h4>
-            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
-          </div>
-          <div class="skill-card" data-animate>
-            <div class="skill-icon"><i class="fab fa-react"></i></div>
-            <h4>React</h4>
-            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
-          </div>
-          <div class="skill-card" data-animate>
-            <div class="skill-icon"><i class="fas fa-database"></i></div>
-            <h4>SQL / Databases</h4>
-            <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
-          </div>
-          <div class="skill-card" data-animate>
-            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
-            <h4>Git & GitHub</h4>
-            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
-          </div>
-        </div>
-        <div class="tools-row" data-animate>
-          <span class="tool-tag">VS Code</span>
-          <span class="tool-tag">Figma</span>
-          <span class="tool-tag">Postman</span>
-          <span class="tool-tag">Linux</span>
-          <span class="tool-tag">MongoDB</span>
-          <span class="tool-tag">Firebase</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section" id="projects">
-      <div class="container">
-        <h2 class="section-title" data-animate>My <span class="gradient-text">Projects</span></h2>
-        <p class="section-subtitle" data-animate>Academic & personal projects I've built</p>
-        <div class="projects-grid">
-          <article class="project-card" data-animate>
-            <div class="project-image">
-              <div class="project-placeholder"><i class="fas fa-search"></i></div>
-            </div>
-            <div class="project-body">
-              <h3>Campus Lost & Found</h3>
-              <p>Developed a user-friendly web application that allows users to post, browse, and claim lost and found items within the campus community..</p>
-              <div class="project-tags">
-                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-              </div>
-              <div class="project-links">
-                <a href="https://dhinesh8023.github.io/Campus-L-T/"
-                  target="_blank"><i class="fab fa-github"></i> Code</a>
-                <a href="https://dhinesh8023.github.io/Campus-L-T/"
-                  target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-animate>
-            <div class="project-image">
-              <div class="project-placeholder"><i class="fas fa-tasks"></i></div>
-            </div>
-            <div class="project-body">
-              <h3>Smart Notes</h3>
-              <p>A smart note-taking application with drag-and-drop, local storage, and dark mode — built for a hackathon.</p>
-              <div class="project-tags">
-                <span>React</span><span>CSS</span><span>LocalStorage</span>
-              </div>
-              <div class="project-links">
-                <a href="https://dhinesh8023.github.io/WD-project-2/" target="_blank"><i class="fab fa-github"></i> Code</a>
-                <a href="https://dhinesh8023.github.io/WD-project-2/" target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
-              </div>
-            </div>
-          </article>
-
-           <article class="project-card" data-animate>
-            <div class="project-image">
-              <div class="project-placeholder"><i class="fas fa-desktop"></i></div>
-            </div>
-            <div class="project-body">
-              <h3>Responsive Page</h3>
-              <p>A responsive web page with a modern design and smooth animations.</p>
-              <div class="project-tags">
-                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-              </div>
-              <div class="project-links">
-                <a href="https://dhinesh8023.github.io/Responsive-page/" target="_blank"><i class="fab fa-github"></i> Code</a>
-                <a href="https://dhinesh8023.github.io/Responsive-page/" target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-animate>
-            <div class="project-image">
-              <div class="project-placeholder"><i class="fas fa-book"></i></div>
-            </div>
-            <div class="project-body">
-              <h3>Study Material</h3>
-              <p>A platform for sharing and accessing study materials with a clean, intuitive interface.</p>
-              <div class="project-tags">
-                <span>React</span><span>CSS</span><span>Flask</span>
-              </div>
-              <div class="project-links">
-                <a href="https://study-material-6gje.vercel.app/browse" target="_blank"><i class="fab fa-github"></i> Code</a>
-                <a href="https://study-material-6gje.vercel.app/browse" target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-animate>
-            <div class="project-image">
-              <div class="project-placeholder"><i class="fas fa-think"></i></div>
-            </div>
-            <div class="project-body">
-              <h3>Quiz Web Page</h3>
-              <p>A simple quiz web page with multiple-choice questions and a timer.</p>
-              <div class="project-tags">
-                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-              </div>
-              <div class="project-links">
-                <a href="https://dhinesh8023.github.io/Quiz-/" target="_blank"><i class="fab fa-github"></i> Code</a>
-                <a href="https://dhinesh8023.github.io/Quiz-/" target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
-              </div>
-            </div>
-          </article>
-
-
-
-          <article class="project-card" data-animate>
-            <div class="project-image">
-              <div class="project-placeholder"><i class="fas fa-truck"></i></div>
-            </div>
-            <div class="project-body">
-              <h3>Drive legal</h3>
-              <p>An AI-powered legal assistant that helps users understand traffic rules, driving regulations, and road safety through an interactive web application.</p>
-              <div class="project-tags">
-                <span>JavaScript</span><span>API</span><span>CSS</span>
-              </div>
-              <div class="project-links">
-                <a href="https://dhinesh8023.github.io/Drive-legal-up/" target="_blank"><i class="fab fa-github"></i> Code</a>
-                <a href="https://dhinesh8023.github.io/Drive-legal-up/" target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education Section -->
-    <section class="section section-alt" id="education">
-      <div class="container">
-        <h2 class="section-title" data-animate><span class="gradient-text">Education</span></h2>
-        <p class="section-subtitle" data-animate>My academic journey</p>
-        <div class="timeline">
-          <div class="timeline-item" data-animate>
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">2024 – 2028</span>
-              <h3>B.Tech in Information Technology</h3>
-              <p class="timeline-org">Hindusthan College of Engineering & Technology , Coimbatore.</p>
-              <p>CGPA: 8.5 / 10 — Coursework: Data Structures, DBMS, Web Development, Machine Learning</p>
-            </div>
-          </div>
-          <div class="timeline-item" data-animate>
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">2023 – 2024</span>
-              <h3>Higher Secondary (12th)</h3>
-              <p class="timeline-org">Pachamuthu Matric Higher Secondary School , Dharmapuri.</p>
-              <p>Percentage: 90% — An Maths-Biology Student </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Certificates Section -->
-    <section class="section" id="certificates">
-      <div class="container">
-        <h2 class="section-title" data-animate><span class="gradient-text">Certificates</span></h2>
-        <p class="section-subtitle" data-animate>Internship & hackathon achievements</p>
-
-        <div class="cert-filters" data-animate>
-          <button class="cert-filter active" data-filter="all">All</button>
-          <button class="cert-filter" data-filter="internship">
-            <i class="fas fa-briefcase"></i> Internships
-          </button>
-          <button class="cert-filter" data-filter="workshop">
-            <i class="fas fa-laptop"></i> Workshops
-          </button>
-        </div>
-
-        <div class="certificates-grid" id="certificates-grid">
-          <div class="cert-card" data-category="internship" data-animate>
-            <div class="cert-image-wrap" data-cert="internship certificate.png" data-title="Web Development Internship — Glowlogics">
-              <img src="internship certificate.png" alt="Web Development Internship Certificate"
-                   onerror="this.parentElement.classList.add('cert-placeholder'); this.style.display='none';" />
-              <div class="cert-overlay">
-                <i class="fas fa-search-plus"></i>
-                <span>View Certificate</span>
-              </div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-badge Internship"><i class="fas fa-graduation-cap"></i> Internship</span>
-              <h3>Web Development Intern</h3>
-              <p>Glowlogics · feb 2026 – may 2026</p>
-            </div>
-          </div>
-
-          <div class="cert-card" data-category="internship" data-animate>
-            <div class="cert-image-wrap" data-cert="Course Completion Certificate.png" data-title="Full Stack Development Course Completion — Glowlogics">
-              <img src="Course Completion Certificate.png" alt="Full Stack Development Course Completion Certificate"
-                   onerror="this.parentElement.classList.add('cert-placeholder'); this.style.display='none';" />
-              <div class="cert-overlay">
-                <i class="fas fa-search-plus"></i>
-                <span>View Certificate</span>
-              </div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-badge course"><i class="fas fa-graduation-cap"></i> Course Completion</span>
-              <h3>Full Stack Development Course Completion</h3>
-              <p>Glowlogics · feb 2026 – May 2026</p>
-            </div>
-          </div>
-
-          <div class="cert-card" data-category="course" data-animate>
-            <div class="cert-image-wrap" data-cert="Infosys Springboard.png" data-title="Python Foundation Certification — Infosys Springboard">
-              <img src="Infosys Springboard.png" alt="Python Foundation Certification"
-                   onerror="this.parentElement.classList.add('cert-placeholder'); this.style.display='none';" />
-              <div class="cert-overlay">
-                <i class="fas fa-search-plus"></i>
-                <span>View Certificate</span>
-              </div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-badge course"><i class="fas fa-graduation-cap"></i> Course</span>
-              <h3>Python Foundation Certification</h3>
-              <p>Infosys Springboard · May 2026</p>
-            </div>
-          </div>
-          <!-- Workshop Certificates -->
-          <div class="cert-card" data-category="workshop" data-animate>
-            <div class="cert-image-wrap" data-cert="Entrepreneurship Development Cell participant Certificate.jpeg" data-title="Entrepreneurship Development Cell participant Certificate">
-              <img src="Entrepreneurship Development Cell participant Certificate.jpeg" alt="Entrepreneurship Development Cell participant Certificate"
-                   onerror="this.parentElement.classList.add('cert-placeholder'); this.style.display='none';" />
-              <div class="cert-overlay">
-                <i class="fas fa-search-plus"></i>
-                <span>View Certificate</span>
-              </div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-badge participant"><i class="fas fa-trophy"></i> Participant</span>
-              <h3>Entrepreneurship Development Cell</h3>
-              <p>Participant · 2025</p>
-            </div>
-          </div>
-
-          <div class="cert-card" data-category="workshop" data-animate>
-            <div class="cert-image-wrap" data-cert="Pumo tech Workshop.jpeg" data-title="Pumo tech Workshop Certificate">
-              <img src="Pumo tech Workshop.jpeg" alt="Pumo tech Workshop Certificate"
-                   onerror="this.parentElement.classList.add('cert-placeholder'); this.style.display='none';" />
-              <div class="cert-overlay">
-                <i class="fas fa-search-plus"></i>
-                <span>View Certificate</span>
-              </div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-badge workshop"><i class="fas fa-laptop"></i> Workshop</span>
-              <h3>Pumo tech Workshop</h3>
-              <p>Participant · 2025</p>
-            </div>
-          </div>
-
-          <div class="cert-card" data-category="workshop" data-animate>
-            <div class="cert-image-wrap" data-cert="Be10x Workshop.png" data-title="Be10x Workshop Certificate">
-              <img src="Be10x Workshop.png" alt="Be10x Workshop Certificate"
-                   onerror="this.parentElement.classList.add('cert-placeholder'); this.style.display='none';" />
-              <div class="cert-overlay">
-                <i class="fas fa-search-plus"></i>
-                <span>View Certificate</span>
-              </div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-badge workshop"><i class="fas fa-laptop"></i> Workshop</span>
-              <h3>Be10x Workshop</h3>
-              <p>Participant · 2025</p>
-            </div>
-          </div>
-        </div>
-
-                  <div class="certificates-grid" id="certificates-grid">
-          <div class="cert-card" data-category="internship" data-animate>
-            <div class="cert-image-wrap" data-cert="Saiket intern image.png" data-title="Web Development Internship — Saiket Systems">
-              <img src="Saiket intern image.png" alt="Web Development Internship Certificate"
-                   onerror="this.parentElement.classList.add('cert-placeholder'); this.style.display='none';" />
-              <div class="cert-overlay">
-                <i class="fas fa-search-plus"></i>
-                <span>View Certificate</span>
-              </div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-badge Internship"><i class="fas fa-graduation-cap"></i> Internship</span>
-              <h3>Web Development Intern</h3>
-              <p>Saiket Systems · June 2026 –July 2026</p>
-            </div>
-          </div>
-          </div>
-
-    <!-- What I Can Do For You Section -->
-    <section class="section section-alt" id="services">
-      <div class="container">
-        <h2 class="section-title" data-animate>What I Can Do <span class="gradient-text">For You</span></h2>
-        <p class="section-subtitle" data-animate>Skills and services I bring to a team or project</p>
-        <div class="services-grid">
-          <div class="service-card" data-animate>
-            <div class="service-icon"><i class="fas fa-code"></i></div>
-            <h3>Web Development</h3>
-            <p>Building responsive, fast-loading websites and web apps from scratch using HTML, CSS, JavaScript, and React.</p>
-          </div>
-          <div class="service-card" data-animate>
-            <div class="service-icon"><i class="fas fa-mobile-screen-button"></i></div>
-            <h3>Responsive Design</h3>
-            <p>Crafting layouts that look and work great on any device — mobile, tablet, or desktop.</p>
-          </div>
-          <div class="service-card" data-animate>
-            <div class="service-icon"><i class="fas fa-server"></i></div>
-            <h3>Full Stack Solutions</h3>
-            <p>Connecting front-end interfaces with back-end logic and databases to build complete, working applications.</p>
-          </div>
-          <div class="service-card" data-animate>
-            <div class="service-icon"><i class="fas fa-bug"></i></div>
-            <h3>Debugging & Optimization</h3>
-            <p>Tracking down issues and improving performance so applications run smoothly and reliably.</p>
-          </div>
-          <div class="service-card" data-animate>
-            <div class="service-icon"><i class="fas fa-people-group"></i></div>
-            <h3>Team Collaboration</h3>
-            <p>Working effectively in teams under deadlines, honed through hackathons and internship experience.</p>
-          </div>
-          <div class="service-card" data-animate>
-            <div class="service-icon"><i class="fas fa-lightbulb"></i></div>
-            <h3>Fast Learning</h3>
-            <p>Quickly picking up new tools, frameworks, and workflows to adapt to a project's needs.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section" id="contact">
-      <div class="container">
-        <h2 class="section-title" data-animate>Get In <span class="gradient-text">Touch</span></h2>
-        <p class="section-subtitle" data-animate>I'm open to internships and entry-level opportunities</p>
-        <div class="contact-grid">
-          <div class="contact-info" data-animate>
-            <div class="contact-card">
-              <i class="fas fa-envelope"></i>
-              <div>
-                <h4>Email</h4>
-                <a href="mailto:your.dhineshjayavel35@gmail.com">dhineshjayavel35@gmail.com</a>
-              </div>
-            </div>
-            <div class="contact-card">
-              <i class="fas fa-phone"></i>
-              <div>
-                <h4>Phone</h4>
-                <a href="tel:+919363930584">+91 9363930584</a>
-              </div>
-            </div>
-            <div class="contact-card">
-              <i class="fas fa-map-marker-alt"></i>
-              <div>
-                <h4>Location</h4>
-                <p>Coimbatore , Tamil Nadu, India</p>
-              </div>
-            </div>
-          </div>
-          <form class="contact-form" id="contact-form" data-animate action="https://formspree.io/f/xykdlvqr" method="POST">
-            <div class="form-group">
-              <input type="text" id="name" name="name" placeholder="Your Name" required />
-            </div>
-            <div class="form-group">
-              <input type="email" id="email" name="email" placeholder="Your Email" required />
-            </div>
-            <div class="form-group">
-              <input type="text" id="subject" name="subject" placeholder="Subject" required />
-            </div>
-            <div class="form-group">
-              <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-full">
-              <i class="fas fa-paper-plane"></i> Send Message
-            </button>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>&copy; 2025 <span class="gradient-text">Dhinesh J</span>. Built with passion.</p>
-      <div class="footer-social">
-        <a href="https://github.com/Dhinesh8023" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/dhinesh-j-129a66315" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
-         <a href="https://wa.me/919363930584" target="_blank"><i class='fab fa-whatsapp'></i>
-              </a>      
-            </div>
-    </div>
-  </footer>
-
-  <!-- Certificate Lightbox Modal -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
-    <button class="lightbox-close" id="lightbox-close" aria-label="Close">
-      <i class="fas fa-times"></i>
-    </button>
-    <div class="lightbox-content">
-      <h3 id="lightbox-title"></h3>
-      <img id="lightbox-img" src="" alt="Certificate" />
     </div>
   </div>
+</section>
 
-  <!-- Back to Top -->
-  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
-    <i class="fas fa-arrow-up"></i>
-  </button>
+<!-- ============================= SKILLS ============================= -->
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head fade-up">
+      <p class="eyebrow">Core skills</p>
+      <h2>Technologies I work with</h2>
+      <p class="sub">The languages, frameworks, and database technologies I reach for most, sharpened through internships, hackathons, and independent projects.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card skill-io" data-pct="88">
+        <div class="ring"><svg viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="16"></circle><circle class="bar" cx="18" cy="18" r="16"></circle></svg><span class="pct">0%</span></div>
+        <div><div class="skill-name">HTML5 &amp; CSS3</div><div class="skill-level">Semantic markup, Flexbox, Grid, CSS animations</div></div>
+      </div>
+      <div class="skill-card skill-io" data-pct="80">
+        <div class="ring"><svg viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="16"></circle><circle class="bar" cx="18" cy="18" r="16"></circle></svg><span class="pct">0%</span></div>
+        <div><div class="skill-name">JavaScript (ES6+)</div><div class="skill-level">DOM manipulation, async/await, APIs, event loops</div></div>
+      </div>
+      <div class="skill-card skill-io" data-pct="74">
+        <div class="ring"><svg viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="16"></circle><circle class="bar" cx="18" cy="18" r="16"></circle></svg><span class="pct">0%</span></div>
+        <div><div class="skill-name">React.js</div><div class="skill-level">Functional components, Hooks, props, state &amp; routing</div></div>
+      </div>
+      <div class="skill-card skill-io" data-pct="72">
+        <div class="ring"><svg viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="16"></circle><circle class="bar" cx="18" cy="18" r="16"></circle></svg><span class="pct">0%</span></div>
+        <div><div class="skill-name">Python</div><div class="skill-level">Scripting, OOP, basic automation &amp; DSA logic</div></div>
+      </div>
+      <div class="skill-card skill-io" data-pct="70">
+        <div class="ring"><svg viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="16"></circle><circle class="bar" cx="18" cy="18" r="16"></circle></svg><span class="pct">0%</span></div>
+        <div><div class="skill-name">SQL &amp; Databases</div><div class="skill-level">Relational schemas, queries, joins, MongoDB basics</div></div>
+      </div>
+      <div class="skill-card skill-io" data-pct="84">
+        <div class="ring"><svg viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="16"></circle><circle class="bar" cx="18" cy="18" r="16"></circle></svg><span class="pct">0%</span></div>
+        <div><div class="skill-name">Git &amp; GitHub</div><div class="skill-level">Version control, branching, pull requests, CI/CD basics</div></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <script src="Script.js"></script>
+<!-- ============================= OTHER SKILLS / TOOLS ============================= -->
+<section id="tools">
+  <div class="wrap">
+    <div class="section-head fade-up">
+      <p class="eyebrow">Developer Toolkit</p>
+      <h2>Tools &amp; workflows I use daily</h2>
+      <p class="sub">The everyday technologies, editors, and platforms powering my development pipeline.</p>
+    </div>
+  </div>
+  <div class="marquee-wrap">
+    <div class="marquee-row r1">
+      <span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">VS Code</span><span class="chip">Figma</span><span class="chip">Postman</span><span class="chip">MongoDB</span><span class="chip">MySQL</span>
+      <span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">VS Code</span><span class="chip">Figma</span><span class="chip">Postman</span><span class="chip">MongoDB</span><span class="chip">MySQL</span>
+    </div>
+    <div class="marquee-row r2">
+      <span class="chip">Tailwind CSS</span><span class="chip">REST APIs</span><span class="chip">Vite</span><span class="chip">Vercel</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Linux</span><span class="chip">npm</span>
+      <span class="chip">Tailwind CSS</span><span class="chip">REST APIs</span><span class="chip">Vite</span><span class="chip">Vercel</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Linux</span><span class="chip">npm</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= ACHIEVEMENTS ============================= -->
+<section id="achievements">
+  <div class="wrap">
+    <div class="section-head fade-up">
+      <p class="eyebrow">By the numbers</p>
+      <h2>Milestones &amp; track record</h2>
+      <p class="sub">Key achievements earned through internships, hackathons, and continuous hands-on engineering.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card fade-up">
+        <svg class="icon stat-icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        <div class="stat-num" data-count="4">0</div>
+        <p class="stat-label">Featured Projects</p>
+      </div>
+      <div class="stat-card fade-up">
+        <svg class="icon stat-icon" viewBox="0 0 24 24"><path d="M12 15a4 4 0 0 0 4-4V5a4 4 0 0 0-8 0v6a4 4 0 0 0 4 4z"/><path d="M19 11a7 7 0 0 1-14 0M12 19v3"/></svg>
+        <div class="stat-num" data-count="2">0</div>
+        <p class="stat-label">Internships Completed</p>
+      </div>
+      <div class="stat-card fade-up">
+        <svg class="icon stat-icon" viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3-5.5-3-5.5 3 1-6.3L3 8.9 9 8z"/></svg>
+        <div class="stat-num" data-count="8">0</div>
+        <p class="stat-label">Certifications &amp; Awards</p>
+      </div>
+      <div class="stat-card fade-up">
+        <svg class="icon stat-icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <div class="stat-num" data-count="6">0</div>
+        <p class="stat-label">Mini Web Applications</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= PROJECTS ============================= -->
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head fade-up">
+      <p class="eyebrow">Projects</p>
+      <h2>Featured Works</h2>
+      <p class="sub">Production-oriented web apps and academic builds taking problems from architecture to working deployments.</p>
+    </div>
+    <div class="projects-grid">
+      <!-- Project 01 -->
+      <div class="tilt-card"><div class="glow"></div>
+        <p class="pnum">01</p>
+        <h3>Campus Lost &amp; Found Portal</h3>
+        <p>A community-driven campus web application enabling students to report, browse, search, and reclaim lost belongings across campus with status updates and category filtering.</p>
+        <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">LocalStorage</span><span class="tag">HTML5/CSS3</span></div>
+        <div class="card-links">
+          <a href="https://github.com/dhinesh8023/Campus-L-T" target="_blank" rel="noopener">Code <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="https://dhinesh8023.github.io/Campus-L-T/" target="_blank" rel="noopener">Live Demo <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+
+      <!-- Project 02 -->
+      <div class="tilt-card"><div class="glow"></div>
+        <p class="pnum">02</p>
+        <h3>Study Material Platform</h3>
+        <p>A centralized academic repository that streamlines subject-wise access to study notes, syllabus references, and university resources with a modern responsive UI.</p>
+        <div class="tag-row"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind CSS</span></div>
+        <div class="card-links">
+          <a href="https://github.com/dhinesh8023/Study-Material" target="_blank" rel="noopener">Code <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="https://study-material-6gje.vercel.app" target="_blank" rel="noopener">Live Demo <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+
+      <!-- Project 03 -->
+      <div class="tilt-card"><div class="glow"></div>
+        <p class="pnum">03</p>
+        <h3>Drive Legal AI Assistant</h3>
+        <p>An intelligent legal and traffic safety advisor that helps road users instantly understand traffic regulations, penalties, safety protocols, and driving laws through an interactive AI interface.</p>
+        <div class="tag-row"><span class="tag">React</span><span class="tag">AI API</span><span class="tag">Vercel</span></div>
+        <div class="card-links">
+          <a href="https://github.com/dhinesh8023/Drive-with-Legal-using-AI" target="_blank" rel="noopener">Code <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="https://drive-legal-ai-gray.vercel.app" target="_blank" rel="noopener">Live Demo <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= MINI PROJECTS (fold) ============================= -->
+<section id="mini-projects">
+  <div class="wrap">
+    <div class="section-head fade-up">
+      <p class="eyebrow">Mini projects</p>
+      <h2>Hands-On Builds &amp; Clones</h2>
+      <p class="sub">Click any card to unfold full architectural details, or click the screenshot to open in high-resolution preview.</p>
+    </div>
+    <div class="mini-grid">
+
+      <!-- Mini 01 -->
+      <div class="fold-card" data-duration="200">
+        <div class="fold-back">
+          <div>
+            <p class="mini-num">Details</p>
+            <h4>To-Do Web Application</h4>
+            <p>An interactive task management app featuring task creation, completion toggles, state persistence via LocalStorage, and responsive UI design.</p>
+            <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">CSS3</span><span class="tag">LocalStorage</span></div>
+            <div class="card-links">
+              <a href="https://github.com/dhinesh8023/Intern_2/tree/fe1400ee09f42673551ca875a5d9c72bd297c642/Intern%202/To-Do" target="_blank" rel="noopener">View Source Code</a>
+            </div>
+          </div>
+          <button class="fold-close">↺ Fold back</button>
+        </div>
+        <div class="fold-front">
+          <div class="mini-shot">
+            <span class="shot-bar"><i></i><i></i><i></i></span>
+            <div class="shot-ph"><b>To Do List</b><small>Interactive Task App</small></div>
+            <img src="To-Do Web Page.png" alt="To Do List output screenshot" loading="lazy" onerror="this.remove()">
+            <span class="shot-zoom" aria-hidden="true"><svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </div>
+          <div>
+            <p class="mini-num">Mini · 01</p>
+            <h3>To Do List App</h3>
+            <p>Task tracker with dynamic DOM manipulation &amp; persistent local storage.</p>
+          </div>
+          <div class="fold-hint">
+            <div class="timer-ring"><svg viewBox="0 0 30 30"><circle class="t-track" cx="15" cy="15" r="13"></circle><circle class="t-bar" cx="15" cy="15" r="13"></circle></svg></div>
+            Click to unfold
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini 02 -->
+      <div class="fold-card" data-duration="200">
+        <div class="fold-back">
+          <div>
+            <p class="mini-num">Details</p>
+            <h4>Web of JD (Blog Platform)</h4>
+            <p>A multi-section blog layout with modern typography, responsive CSS Grid layout, and smooth micro-interactions.</p>
+            <div class="tag-row"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Responsive</span></div>
+            <div class="card-links">
+              <a href="https://github.com/dhinesh8023/Intern_2/tree/fe1400ee09f42673551ca875a5d9c72bd297c642/Intern%202/Blog%20post" target="_blank" rel="noopener">View Source Code</a>
+            </div>
+          </div>
+          <button class="fold-close">↺ Fold back</button>
+        </div>
+        <div class="fold-front">
+          <div class="mini-shot">
+            <span class="shot-bar"><i></i><i></i><i></i></span>
+            <div class="shot-ph"><b>Web of JD</b><small>Blog Layout</small></div>
+            <img src="Web of JD.png" alt="Web of JD Blog Page screenshot" loading="lazy" onerror="this.remove()">
+            <span class="shot-zoom" aria-hidden="true"><svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </div>
+          <div>
+            <p class="mini-num">Mini · 02</p>
+            <h3>Web of JD — Blog</h3>
+            <p>A content-focused editorial layout built with semantic HTML &amp; responsive styling.</p>
+          </div>
+          <div class="fold-hint">
+            <div class="timer-ring"><svg viewBox="0 0 30 30"><circle class="t-track" cx="15" cy="15" r="13"></circle><circle class="t-bar" cx="15" cy="15" r="13"></circle></svg></div>
+            Click to unfold
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini 03 -->
+      <div class="fold-card" data-duration="200">
+        <div class="fold-back">
+          <div>
+            <p class="mini-num">Details</p>
+            <h4>Grade &amp; Performance Calculator</h4>
+            <p>A student utility web application that computes cumulative grades, percentages, and performance classifications with immediate feedback.</p>
+            <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">Logic</span><span class="tag">CSS3</span></div>
+            <div class="card-links">
+              <a href="https://github.com/dhinesh8023/Intern_2/tree/fe1400ee09f42673551ca875a5d9c72bd297c642/Intern%202/Clone%20webpage" target="_blank" rel="noopener">View Source Code</a>
+            </div>
+          </div>
+          <button class="fold-close">↺ Fold back</button>
+        </div>
+        <div class="fold-front">
+          <div class="mini-shot">
+            <span class="shot-bar"><i></i><i></i><i></i></span>
+            <div class="shot-ph"><b>Grade Generator</b><small>Calculator App</small></div>
+            <img src="Grade generator 2.png" alt="Grade Generator Web Page screenshot" loading="lazy" onerror="this.remove()">
+            <span class="shot-zoom" aria-hidden="true"><svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </div>
+          <div>
+            <p class="mini-num">Mini · 03</p>
+            <h3>Grade Generator</h3>
+            <p>Dynamic score evaluation tool with input validation and conditional formatting.</p>
+          </div>
+          <div class="fold-hint">
+            <div class="timer-ring"><svg viewBox="0 0 30 30"><circle class="t-track" cx="15" cy="15" r="13"></circle><circle class="t-bar" cx="15" cy="15" r="13"></circle></svg></div>
+            Click to unfold
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini 04 -->
+      <div class="fold-card" data-duration="200">
+        <div class="fold-back">
+          <div>
+            <p class="mini-num">Details</p>
+            <h4>E-Commerce Product Card</h4>
+            <p>A responsive e-commerce product showcase component featuring discount badges, color selectors, rating stars, and interactive hover states.</p>
+            <div class="tag-row"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">UI/UX</span></div>
+            <div class="card-links">
+              <a href="https://github.com/dhinesh8023/Intern_2/tree/fe1400ee09f42673551ca875a5d9c72bd297c642/Intern%202/Product%20Card" target="_blank" rel="noopener">View Source Code</a>
+            </div>
+          </div>
+          <button class="fold-close">↺ Fold back</button>
+        </div>
+        <div class="fold-front">
+          <div class="mini-shot">
+            <span class="shot-bar"><i></i><i></i><i></i></span>
+            <div class="shot-ph"><b>Product Page</b><small>E-Commerce Card</small></div>
+            <img src="product card.png" alt="Product Card screenshot" loading="lazy" onerror="this.remove()">
+            <span class="shot-zoom" aria-hidden="true"><svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </div>
+          <div>
+            <p class="mini-num">Mini · 04</p>
+            <h3>Product Showcase Card</h3>
+            <p>Modern e-commerce UI component with clean shadows, typography &amp; hover transitions.</p>
+          </div>
+          <div class="fold-hint">
+            <div class="timer-ring"><svg viewBox="0 0 30 30"><circle class="t-track" cx="15" cy="15" r="13"></circle><circle class="t-bar" cx="15" cy="15" r="13"></circle></svg></div>
+            Click to unfold
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini 05 -->
+      <div class="fold-card" data-duration="200">
+        <div class="fold-back">
+          <div>
+            <p class="mini-num">Details</p>
+            <h4>Interactive Quiz Application</h4>
+            <p>A timed web quiz app featuring multiple-choice questions, live scoring tally, instant correct/incorrect visual feedback, and final score summary.</p>
+            <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">DOM</span><span class="tag">CSS3</span></div>
+            <div class="card-links">
+              <a href="https://github.com/dhinesh8023/Intern_2/tree/fe1400ee09f42673551ca875a5d9c72bd297c642/Intern%202/Quiz%20app" target="_blank" rel="noopener">View Source Code</a>
+            </div>
+          </div>
+          <button class="fold-close">↺ Fold back</button>
+        </div>
+        <div class="fold-front">
+          <div class="mini-shot">
+            <span class="shot-bar"><i></i><i></i><i></i></span>
+            <div class="shot-ph"><b>Quiz App</b><small>Interactive Quiz</small></div>
+            <img src="Quiz 2.png" alt="Quiz Page screenshot" loading="lazy" onerror="this.remove()">
+            <span class="shot-zoom" aria-hidden="true"><svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </div>
+          <div>
+            <p class="mini-num">Mini · 05</p>
+            <h3>Interactive Quiz App</h3>
+            <p>Multi-question quiz engine with instant score computation and answer verification.</p>
+          </div>
+          <div class="fold-hint">
+            <div class="timer-ring"><svg viewBox="0 0 30 30"><circle class="t-track" cx="15" cy="15" r="13"></circle><circle class="t-bar" cx="15" cy="15" r="13"></circle></svg></div>
+            Click to unfold
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini 06 -->
+      <div class="fold-card" data-duration="200">
+        <div class="fold-back">
+          <div>
+            <p class="mini-num">Details</p>
+            <h4>Adaptive Responsive Web Page</h4>
+            <p>A full responsive landing page exercise built from scratch using CSS media queries, fluid sizing (clamp), and adaptive flex containers.</p>
+            <div class="tag-row"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Mobile-First</span></div>
+            <div class="card-links">
+              <a href="https://github.com/dhinesh8023/Intern_2/tree/fe1400ee09f42673551ca875a5d9c72bd297c642/Intern%202/Responisve%20webpage" target="_blank" rel="noopener">View Source Code</a>
+            </div>
+          </div>
+          <button class="fold-close">↺ Fold back</button>
+        </div>
+        <div class="fold-front">
+          <div class="mini-shot">
+            <span class="shot-bar"><i></i><i></i><i></i></span>
+            <div class="shot-ph"><b>Responsive Page</b><small>Landing Page</small></div>
+            <img src="Responsive 3.png" alt="Responsive Web Page screenshot" loading="lazy" onerror="this.remove()">
+            <span class="shot-zoom" aria-hidden="true"><svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </div>
+          <div>
+            <p class="mini-num">Mini · 06</p>
+            <h3>Adaptive Landing Page</h3>
+            <p>Cross-device layout demonstrating fluid typography, flex alignments &amp; breakpoints.</p>
+          </div>
+          <div class="fold-hint">
+            <div class="timer-ring"><svg viewBox="0 0 30 30"><circle class="t-track" cx="15" cy="15" r="13"></circle><circle class="t-bar" cx="15" cy="15" r="13"></circle></svg></div>
+            Click to unfold
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================= TECHNICAL JOURNEY ============================= -->
+<section id="journey">
+  <div class="wrap">
+    <div class="section-head fade-up">
+      <p class="eyebrow">Technical journey</p>
+      <h2>How I got here</h2>
+      <p class="sub">Key academic milestones, internships, and hackathons that shaped my engineering mindset.</p>
+    </div>
+    <div class="journey-line-wrap">
+      <svg preserveAspectRatio="none"><line x1="1" y1="0" x2="1" y2="100%"></line><line class="progress" id="journeyProgress" x1="1" y1="0" x2="1" y2="100%"></line></svg>
+
+      <div class="jitem"><span class="jdot"></span>
+        <p class="jdate">2021 – 2022</p>
+        <h4>Matriculation (10th Standard)</h4>
+        <p>Secured 90% at Carmel Matriculation School, Dharmapuri, building strong analytical skills and academic discipline.</p>
+      </div>
+
+      <div class="jitem"><span class="jdot"></span>
+        <p class="jdate">2023 – 2024</p>
+        <h4>Higher Secondary (12th Standard) — Maths &amp; Biology</h4>
+        <p>Graduated from Pachamuthu Matric Higher Secondary School with 85%, developing a keen interest in programming, logic, and computational systems.</p>
+      </div>
+
+      <div class="jitem"><span class="jdot"></span>
+        <p class="jdate">2024 – Present</p>
+        <h4>Started B.Tech in Information Technology</h4>
+        <p>Joined Hindusthan College of Engineering &amp; Technology, maintaining a strong 8.5 CGPA while mastering Data Structures, DBMS, Web Development, and OOP.</p>
+      </div>
+
+      <div class="jitem"><span class="jdot"></span>
+        <p class="jdate">2025</p>
+        <h4>Workshops, AI Seminars &amp; Competitions</h4>
+        <p>Participated in the Entrepreneurship Development Cell, Pumo Tech Workshop, and Be10x AI Workshop, gaining hands-on exposure to practical tech workflows.</p>
+      </div>
+
+      <div class="jitem"><span class="jdot"></span>
+        <p class="jdate">Feb – May 2026</p>
+        <h4>Web Development Internship at Glowlogics</h4>
+        <p>Built responsive frontend features, integrated DOM logic with HTML/CSS/JavaScript, and learned real-world code reviews and version control standards.</p>
+      </div>
+
+      <div class="jitem"><span class="jdot"></span>
+        <p class="jdate">May 2026</p>
+        <h4>Full Stack &amp; Python Certifications</h4>
+        <p>Completed the comprehensive Full Stack Development certification through Glowlogics and earned the Python Foundation Certification from Infosys Springboard.</p>
+      </div>
+
+      <div class="jitem"><span class="jdot"></span>
+        <p class="jdate">June – July 2026</p>
+        <h4>Web Development Internship at Saiket Systems</h4>
+        <p>Worked on practical client components, UI refactoring, and web responsiveness, expanding full-stack exposure.</p>
+      </div>
+
+      <div class="jitem"><span class="jdot"></span>
+        <p class="jdate">2026</p>
+        <h4>Hackathons &amp; Active Production Building</h4>
+        <p>Participated in Hackace 2026 and Smart India Hackathon (SIH-26190). Actively shipping full stack web applications and ready for entry-level engineering roles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= EDUCATION ============================= -->
+<section id="education">
+  <div class="wrap">
+    <div class="section-head fade-up">
+      <p class="eyebrow">Education</p>
+      <h2>Academic Foundation</h2>
+      <p class="sub">Structured technical training and academic excellence.</p>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card"><div class="pin"></div>
+        <p class="edu-date">2024 – 2028</p>
+        <h3>B.Tech in Information Technology</h3>
+        <p class="edu-school">Hindusthan College of Engineering &amp; Technology, Coimbatore</p>
+        <p class="edu-meta">Current CGPA: 8.5 / 10<br>Coursework: Data Structures &amp; Algorithms, DBMS, Web Development, Computer Networks, Operating Systems</p>
+      </div>
+      <div class="edu-card"><div class="pin"></div>
+        <p class="edu-date">2023 – 2024</p>
+        <h3>Higher Secondary Certificate (12th)</h3>
+        <p class="edu-school">Pachamuthu Matric Higher Secondary School, Dharmapuri</p>
+        <p class="edu-meta">Score: 85%<br>Stream: Mathematics &amp; Biology</p>
+      </div>
+      <div class="edu-card"><div class="pin"></div>
+        <p class="edu-date">2021 – 2022</p>
+        <h3>Secondary School Leaving Certificate (10th)</h3>
+        <p class="edu-school">Carmel Matriculation School, Dharmapuri</p>
+        <p class="edu-meta">Score: 90%<br>Stream: General Studies</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CERTIFICATES ============================= -->
+<section id="certificates">
+  <div class="wrap">
+    <div class="section-head fade-up">
+      <p class="eyebrow">Certificates</p>
+      <h2>Internships, Courses &amp; Workshops</h2>
+      <p class="sub">Verified credentials earned across professional internships, technical courses, and hackathons. Click any card to inspect the certificate.</p>
+    </div>
+    <div class="cert-filters">
+      <button class="active" data-filter="all">All (8)</button>
+      <button data-filter="internship">Internships</button>
+      <button data-filter="course">Courses</button>
+      <button data-filter="participant">Workshops &amp; Events</button>
+    </div>
+    <div class="cert-grid" id="certGrid">
+
+      <!-- Certificate 01 -->
+      <div class="cert-card" data-cat="internship">
+        <div class="cert-thumb">
+          <img src="internship certificate.png" alt="Web Development Intern certificate — Glowlogics" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="cert-fallback"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6-5.5-3-5.5 3 1-6L3 8.9 9 8z"/></svg><span>Glowlogics Certificate</span></div>
+        </div>
+        <div class="cert-meta"><p class="cert-tag">Internship</p><h4>Web Development Intern</h4><p class="cert-org">Glowlogics · Feb – May 2026</p></div>
+      </div>
+
+      <!-- Certificate 02 -->
+      <div class="cert-card" data-cat="internship">
+        <div class="cert-thumb">
+          <img src="Saiket intern image.png" alt="Web Development Intern certificate — Saiket" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="cert-fallback"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6-5.5-3-5.5 3 1-6L3 8.9 9 8z"/></svg><span>Saiket Certificate</span></div>
+        </div>
+        <div class="cert-meta"><p class="cert-tag">Internship</p><h4>Web Development Intern</h4><p class="cert-org">Saiket Systems · June – July 2026</p></div>
+      </div>
+
+      <!-- Certificate 03 -->
+      <div class="cert-card" data-cat="course">
+        <div class="cert-thumb">
+          <img src="Course Completion Certificate.png" alt="Full Stack Development course certificate — Glowlogics" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="cert-fallback"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6-5.5-3-5.5 3 1-6L3 8.9 9 8z"/></svg><span>Full Stack Certificate</span></div>
+        </div>
+        <div class="cert-meta"><p class="cert-tag">Course</p><h4>Full Stack Development</h4><p class="cert-org">Glowlogics · Feb – May 2026</p></div>
+      </div>
+
+      <!-- Certificate 04 -->
+      <div class="cert-card" data-cat="course">
+        <div class="cert-thumb">
+          <img src="Infosys Springboard.png" alt="Python Foundation certification — Infosys Springboard" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="cert-fallback"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6-5.5-3-5.5 3 1-6L3 8.9 9 8z"/></svg><span>Infosys Certificate</span></div>
+        </div>
+        <div class="cert-meta"><p class="cert-tag">Course</p><h4>Python Foundation Certification</h4><p class="cert-org">Infosys Springboard · May 2026</p></div>
+      </div>
+
+      <!-- Certificate 05 -->
+      <div class="cert-card" data-cat="participant">
+        <div class="cert-thumb">
+          <img src="Hackace 2026 participant certificate.png" alt="Hackace 2026 Hackathon participant certificate" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="cert-fallback"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6-5.5-3-5.5 3 1-6L3 8.9 9 8z"/></svg><span>Hackace Certificate</span></div>
+        </div>
+        <div class="cert-meta"><p class="cert-tag">Hackathon</p><h4>Hackace 2026</h4><p class="cert-org">National Level Hackathon · 2026</p></div>
+      </div>
+
+      <!-- Certificate 06 -->
+      <div class="cert-card" data-cat="participant">
+        <div class="cert-thumb">
+          <img src="Entrepreneurship Development Cell participant Certificate.jpeg" alt="Entrepreneurship Development Cell certificate" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="cert-fallback"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6-5.5-3-5.5 3 1-6L3 8.9 9 8z"/></svg><span>EDC Certificate</span></div>
+        </div>
+        <div class="cert-meta"><p class="cert-tag">Participant</p><h4>Entrepreneurship Development Cell</h4><p class="cert-org">Innovation Cell · 2025</p></div>
+      </div>
+
+      <!-- Certificate 07 -->
+      <div class="cert-card" data-cat="participant">
+        <div class="cert-thumb">
+          <img src="Pumo tech Workshop.jpeg" alt="Pumo Tech Workshop certificate" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="cert-fallback"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6-5.5-3-5.5 3 1-6L3 8.9 9 8z"/></svg><span>Pumo Tech Certificate</span></div>
+        </div>
+        <div class="cert-meta"><p class="cert-tag">Workshop</p><h4>Pumo Tech Workshop</h4><p class="cert-org">Technical Workshop · 2025</p></div>
+      </div>
+
+      <!-- Certificate 08 -->
+      <div class="cert-card" data-cat="participant">
+        <div class="cert-thumb">
+          <img src="Be10x Workshop.png" alt="Be10x AI &amp; Tech Workshop certificate" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="cert-fallback"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6-5.5-3-5.5 3 1-6L3 8.9 9 8z"/></svg><span>Be10x Certificate</span></div>
+        </div>
+        <div class="cert-meta"><p class="cert-tag">Workshop</p><h4>Be10x AI &amp; Tech Workshop</h4><p class="cert-org">AI Tools &amp; Productivity · 2025</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CERTIFICATE LIGHTBOX ============================= -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <button class="lb-close" id="lbClose" aria-label="Close certificate preview">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="lb-thumb" id="lbThumb"></div>
+    <p class="cert-tag" id="lbTag"></p>
+    <h3 id="lbTitle" style="margin:.3rem 0;"></h3>
+    <p style="color:var(--ink-dim);font-size:.9rem;" id="lbOrg"></p>
+  </div>
+</div>
+
+<!-- ============================= MINI PROJECT IMAGE VIEWER ============================= -->
+<div class="shotbox" id="shotBox" aria-hidden="true" role="dialog" aria-label="Project output preview">
+  <button class="sb-close" id="sbClose" aria-label="Close preview"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="sb-nav prev" id="sbPrev" aria-label="Previous project"><svg class="icon" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <figure class="sb-fig" id="sbFig">
+    <div class="sb-frame">
+      <span class="shot-bar"><i></i><i></i><i></i></span>
+      <div class="sb-media" id="sbMedia"></div>
+    </div>
+    <figcaption>
+      <div><p class="mini-num" id="sbNum"></p><h3 id="sbTitle"></h3></div>
+      <div class="sb-links" id="sbLinks"></div>
+    </figcaption>
+  </figure>
+  <button class="sb-nav next" id="sbNext" aria-label="Next project"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+</div>
+
+<!-- ============================= SERVICES ============================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head fade-up">
+      <p class="eyebrow">Core competencies</p>
+      <h2>What I bring to your engineering team</h2>
+      <p class="sub">Practical skills and technical habits developed through coursework, internships, and rapid hackathon sprints.</p>
+    </div>
+    <div class="services-list" id="servicesList">
+      <div class="svc-item open">
+        <div class="svc-head"><div class="left"><span class="svc-num">01</span><h3>Frontend &amp; React Development</h3></div><button class="svc-toggle"><svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        <div class="svc-body"><div class="svc-body-inner">Building dynamic, component-driven web interfaces using React.js, modern JavaScript (ES6+), HTML5, and CSS3 with clean modular structure and state management.</div></div>
+      </div>
+      <div class="svc-item">
+        <div class="svc-head"><div class="left"><span class="svc-num">02</span><h3>Responsive &amp; Mobile-First Design</h3></div><button class="svc-toggle"><svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        <div class="svc-body"><div class="svc-body-inner">Translating UI/UX mockups into fluid layouts that render flawlessly across mobile smartphones, tablets, laptops, and ultra-wide screens.</div></div>
+      </div>
+      <div class="svc-item">
+        <div class="svc-head"><div class="left"><span class="svc-num">03</span><h3>Full-Stack &amp; API Integration</h3></div><button class="svc-toggle"><svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        <div class="svc-body"><div class="svc-body-inner">Connecting interactive frontend components to backend REST APIs, Node.js/Express servers, and SQL or MongoDB databases for complete end-to-end functionality.</div></div>
+      </div>
+      <div class="svc-item">
+        <div class="svc-head"><div class="left"><span class="svc-num">04</span><h3>Clean Code &amp; Debugging</h3></div><button class="svc-toggle"><svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        <div class="svc-body"><div class="svc-body-inner">Writing readable, maintainable, self-documenting code. Experienced in browser DevTools, network debugging, error logging, and performance tuning.</div></div>
+      </div>
+      <div class="svc-item">
+        <div class="svc-head"><div class="left"><span class="svc-num">05</span><h3>Git, GitHub &amp; Agile Teamwork</h3></div><button class="svc-toggle"><svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        <div class="svc-body"><div class="svc-body-inner">Comfortable working with Git branches, feature PRs, code reviews, and deadline sprints proven through competitive hackathons and dual internship roles.</div></div>
+      </div>
+      <div class="svc-item">
+        <div class="svc-head"><div class="left"><span class="svc-num">06</span><h3>Fast Learning &amp; Adaptability</h3></div><button class="svc-toggle"><svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        <div class="svc-body"><div class="svc-body-inner">Rapidly absorbing new libraries, developer tooling, and company-specific codebases with curiosity, positive attitude, and high coachability.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CONTACT ============================= -->
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h2 style="font-size:clamp(1.6rem,3.4vw,2.2rem);">Let's connect &amp; build together</h2>
+      <p style="color:var(--ink-dim);margin-top:1rem;">I am actively seeking software engineering fresher roles, frontend/full-stack developer opportunities, and internships. Reach out via email, phone, or drop a message below.</p>
+      <div class="contact-info-list">
+        <div class="contact-info-item">
+          <div class="ic"><svg class="icon" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg></div>
+          <div><p class="lbl">Email</p><a class="val" href="mailto:dhineshjayavel35@gmail.com">dhineshjayavel35@gmail.com</a></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ic"><svg class="icon" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 3a2 2 0 0 1-.4 2.1L8 10.2a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c1 .4 2 .6 3 .7a2 2 0 0 1 1.7 2z"/></svg></div>
+          <div><p class="lbl">Phone / WhatsApp</p><a class="val" href="tel:+919363930584">+91 93639 30584</a></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ic"><svg class="icon" viewBox="0 0 24 24"><path d="M21 10.5c0 6.5-9 12-9 12s-9-5.5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10.5" r="3"/></svg></div>
+          <div><p class="lbl">Location</p><p class="val">Coimbatore &amp; Dharmapuri, Tamil Nadu, India</p></div>
+        </div>
+      </div>
+    </div>
+    <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <div class="field">
+        <input type="text" name="name" id="cf-name" placeholder=" " required>
+        <label for="cf-name">Your name</label>
+      </div>
+      <div class="field">
+        <input type="email" name="email" id="cf-email" placeholder=" " required>
+        <label for="cf-email">Your email</label>
+      </div>
+      <div class="field">
+        <textarea name="message" id="cf-message" placeholder=" " rows="4" required></textarea>
+        <label for="cf-message">Your message or opportunity details</label>
+      </div>
+      <button type="submit" class="btn btn-solid submit-btn">
+        <span class="btn-label">Send Message</span>
+        <span class="spinner"></span>
+      </button>
+      <p class="form-msg" id="formMsg"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <p>© 2026 Dhinesh J. Built with passion &amp; precision.</p>
+    <div class="footer-socials">
+      <a href="https://github.com/dhinesh8023" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.4c0-1 .3-1.6 1-2.2-3.4-.4-7-1.7-7-7.5A5.9 5.9 0 0 1 12 4.8a5.5 5.5 0 0 1 5-1.4c1 0 2 .4 2 .4a5.9 5.9 0 0 1 1.6 4.1c0 5.8-3.6 7.1-7 7.5.7.6 1 1.4 1 2.5V22"/></svg></a>
+      <a href="https://www.linkedin.com/in/dhinesh-j-129a66315" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="7.5" y1="10.5" x2="7.5" y2="16.5"/><circle cx="7.5" cy="7" r=".3"/><path d="M11.5 16.5v-4a2.5 2.5 0 0 1 5 0v4"/><line x1="11.5" y1="10.5" x2="11.5" y2="16.5"/></svg></a>
+      <a href="https://wa.me/919363930584" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.5-6.6"/><path d="M8 10a1 1 0 0 1 1-1h.3a1 1 0 0 1 .9.6l.6 1.4a1 1 0 0 1-.2 1.1l-.5.5a5 5 0 0 0 2.3 2.3l.5-.5a1 1 0 0 1 1.1-.2l1.4.6a1 1 0 0 1 .6.9v.3a1 1 0 0 1-1 1A8 8 0 0 1 8 10z"/></svg></a>
+      <a href="mailto:dhineshjayavel35@gmail.com" aria-label="Email"><svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg class="ring" viewBox="0 0 44 44"><circle class="track" cx="22" cy="22" r="19"></circle><circle class="bar" cx="22" cy="22" r="19"></circle></svg>
+  <svg class="icon" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
 </body>
 </html>

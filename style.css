@@ -381,14 +381,13 @@ section{padding:clamp(4rem,9vw,7rem) 0;position:relative;}
 .cert-card h4{font-size:1rem;margin:.3rem 0;}
 .cert-card .cert-org{font-size:.84rem;color:var(--ink-dim);}
 
-.lightbox{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(6,9,8,.88);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .3s;}
+.lightbox{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(6,9,8,.85);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s;}
 .lightbox.open{opacity:1;pointer-events:auto;}
-.lightbox-inner{background:var(--surface);border-radius:var(--radius-md);max-width:min(840px,94vw);width:100%;padding:clamp(1rem,3vw,1.6rem);transform:scale(.85);transition:transform .3s;border:1px solid var(--line-strong);position:relative;box-shadow:0 30px 80px -20px rgba(0,0,0,.85);}
+.lightbox-inner{background:var(--surface);border-radius:var(--radius-md);max-width:560px;width:90%;padding:1.4rem;transform:scale(.85);transition:transform .3s;border:1px solid var(--line);}
 .lightbox.open .lightbox-inner{transform:scale(1);}
-.lightbox-inner .lb-thumb{border-radius:10px;overflow:hidden;background:var(--bg-soft);position:relative;margin-bottom:1rem;display:flex;align-items:center;justify-content:center;min-height:220px;max-height:70vh;}
-.lightbox-inner .lb-thumb img{width:100%;max-height:68vh;object-fit:contain;display:block;}
-.lb-close{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line-strong);color:var(--ink);display:flex;align-items:center;justify-content:center;transition:border-color .25s,color .25s,transform .25s;z-index:2;}
-.lb-close:hover{border-color:var(--amber);color:var(--amber);transform:rotate(90deg);}
+.lightbox-inner .lb-thumb{border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:var(--surface-2);position:relative;margin-bottom:1rem;}
+.lightbox-inner .lb-thumb img{width:100%;height:100%;object-fit:cover;}
+.lb-close{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;}
 
 /* ============================= SERVICES (accordion) ============================= */
 .services-list{border-top:1px solid var(--line);}

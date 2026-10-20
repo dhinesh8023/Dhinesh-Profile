@@ -69,13 +69,7 @@ window.addEventListener('resize', sizeCanvas);
 drawParticles();
 
 /* ============================= HERO: typewriter ============================= */
-const roles = [
-  'IT Fresher & Software Engineer',
-  'Full Stack Web Developer',
-  'React.js & Frontend Specialist',
-  'Python & JavaScript Programmer',
-  'Fast Learner & Problem Solver'
-];
+const roles = ['Frontend Developer','React Enthusiast','Problem Solver','Fast Learner','IT Fresher'];
 const typedEl = document.getElementById('typedRole');
 let ri=0, ci=0, deleting=false;
 function typeLoop(){
@@ -286,10 +280,6 @@ const lbThumb = document.getElementById('lbThumb');
 const lbTag = document.getElementById('lbTag');
 const lbTitle = document.getElementById('lbTitle');
 const lbOrg = document.getElementById('lbOrg');
-function closeLightbox(){
-  lightbox.classList.remove('open');
-  document.body.classList.remove('no-scroll');
-}
 certCards.forEach(card=>{
   card.addEventListener('click',()=>{
     lbThumb.innerHTML = card.querySelector('.cert-thumb').innerHTML;
@@ -297,14 +287,10 @@ certCards.forEach(card=>{
     lbTitle.textContent = card.querySelector('h4').textContent;
     lbOrg.textContent = card.querySelector('.cert-org').textContent;
     lightbox.classList.add('open');
-    document.body.classList.add('no-scroll');
   });
 });
-document.getElementById('lbClose').addEventListener('click', closeLightbox);
-lightbox.addEventListener('click',(e)=>{ if(e.target===lightbox) closeLightbox(); });
-document.addEventListener('keydown', (e)=>{
-  if(e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
-});
+document.getElementById('lbClose').addEventListener('click',()=>lightbox.classList.remove('open'));
+lightbox.addEventListener('click',(e)=>{ if(e.target===lightbox) lightbox.classList.remove('open'); });
 
 /* ============================= SERVICES: accordion ============================= */
 document.querySelectorAll('.svc-item').forEach(item=>{
@@ -323,7 +309,7 @@ document.querySelectorAll('.svc-item').forEach(item=>{
   });
 });
 
-/* ============================= CONTACT: Submission & Direct Mail Fallback ============================= */
+/* ============================= CONTACT: Formspree AJAX submit ============================= */
 const form = document.getElementById('contactForm');
 const submitBtn = form.querySelector('.submit-btn');
 const formMsg = document.getElementById('formMsg');
@@ -331,23 +317,6 @@ form.addEventListener('submit', async (e)=>{
   e.preventDefault();
   submitBtn.classList.add('loading');
   formMsg.className = 'form-msg';
-
-  const name = document.getElementById('cf-name').value.trim();
-  const email = document.getElementById('cf-email').value.trim();
-  const msg = document.getElementById('cf-message').value.trim();
-
-  // If Formspree placeholder is present, gracefully trigger mailto
-  if(form.action.includes('YOUR_FORM_ID')){
-    setTimeout(()=>{
-      submitBtn.classList.remove('loading');
-      formMsg.textContent = "Thank you! Opening your email client to send directly to dhineshjayavel35@gmail.com...";
-      formMsg.classList.add('show','ok');
-      const mailtoUrl = `mailto:dhineshjayavel35@gmail.com?subject=${encodeURIComponent('Portfolio Contact from ' + name)}&body=${encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + msg)}`;
-      window.location.href = mailtoUrl;
-    }, 400);
-    return;
-  }
-
   try{
     const res = await fetch(form.action, {
       method:'POST',
@@ -360,15 +329,13 @@ form.addEventListener('submit', async (e)=>{
       formMsg.classList.add('show','ok');
       form.reset();
     } else {
-      formMsg.textContent = "Opening email fallback to ensure your message is delivered...";
-      formMsg.classList.add('show','ok');
-      window.location.href = `mailto:dhineshjayavel35@gmail.com?subject=Portfolio Inquiry&body=${encodeURIComponent(msg)}`;
+      formMsg.textContent = "Something went wrong. Please try again or email me directly.";
+      formMsg.classList.add('show','err');
     }
   } catch(err){
     submitBtn.classList.remove('loading');
-    formMsg.textContent = "Opening email fallback directly to dhineshjayavel35@gmail.com...";
-    formMsg.classList.add('show','ok');
-    window.location.href = `mailto:dhineshjayavel35@gmail.com?subject=Portfolio Inquiry&body=${encodeURIComponent(msg)}`;
+    formMsg.textContent = "Network error — please email me directly.";
+    formMsg.classList.add('show','err');
   }
 });
 

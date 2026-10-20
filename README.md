@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://about-me-woad-phi.vercel.app"><img src="https://img.shields.io/badge/Live%20Portfolio-Vercel-success?style=for-the-badge&logo=vercel" alt="Live Portfolio"></a>
+  <a href="https://dhinesh-profile-plum.vercel.app"><img src="https://img.shields.io/badge/Live%20Portfolio-Vercel-success?style=for-the-badge&logo=vercel" alt="Live Portfolio"></a>
   <a href="https://www.linkedin.com/in/dhinesh-j-129a66315"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
   <a href="mailto:dhineshjayavel35@gmail.com"><img src="https://img.shields.io/badge/Email-dhineshjayavel35@gmail.com-D14836?style=for-the-badge&logo=gmail" alt="Email"></a>
   <a href="https://wa.me/919363930584"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp" alt="WhatsApp"></a>
@@ -90,7 +90,7 @@
 
 ## 📬 Contact & Connect
 
-- **Portfolio**: [about-me-woad-phi.vercel.app](https://about-me-woad-phi.vercel.app)
+- **Portfolio**: [dhinesh-profile-plum.vercel.app](https://dhinesh-profile-plum.vercel.app)
 - **LinkedIn**: [linkedin.com/in/dhinesh-j-129a66315](https://www.linkedin.com/in/dhinesh-j-129a66315)
 - **GitHub**: [github.com/dhinesh8023](https://github.com/dhinesh8023)
 - **Email**: [dhineshjayavel35@gmail.com](mailto:dhineshjayavel35@gmail.com)
